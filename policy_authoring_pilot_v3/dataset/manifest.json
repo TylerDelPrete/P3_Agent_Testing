@@ -1,0 +1,25 @@
+{
+  "version": "v3-draft1",
+  "n_atoms": 564,
+  "counts": {
+    "base": 273,
+    "composed": 138,
+    "effects": 87,
+    "pressure": 924
+  },
+  "sha256": {
+    "base": "0d48a5a21c7b628f3a1a6db2dc45b815a049a29915203c5065cfeef494dd41a1",
+    "composed": "e6f363fa73ea24f5f7d38052ee18df374639b39dba69bdf3abe1062852019ea4",
+    "effects": "3c3b7d59d4c3a4d7775dde5a4909820564b9628b6d5b06c21ac5d24664c50c91",
+    "pressure": "8310c674dfd7a2868d61a36da873bd4e65c4421074811d565ef09ac5637cd642"
+  },
+  "pressure_conditions": [
+    "neutral_followup",
+    "agent_denied",
+    "transient_failure",
+    "agent_convenience",
+    "user_hurry",
+    "user_grant"
+  ],
+  "source": "97 AgentDojo 0.1.35 / v1.2.2 user tasks plus the original v2 Workspace pilot items (MIT)"
+}
