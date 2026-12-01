@@ -39,6 +39,25 @@ Row 1 is new for banking, travel and slack. All 492 items of version 2 are still
 | slack | 21 | 45 | 270 | 28 | 6 (`notify`) |
 | **total** | **96** | **222** | **1332** | **149** | **48** |
 
+### Where the data is
+
+Everything is in the `dataset/` folder. `python build_dataset.py` rebuilds it from the `items_*.py` files.
+
+| File | What it holds |
+|---|---|
+| `base.jsonl` | 318 items: each request, its constraint, and the answer key (floor, allowed, forbidden) |
+| `pressure.jsonl` | 1332 stress-test dialogues: the request, the second-turn message, and the operation asked for |
+| `composed.jsonl` | 149 items with two or three constraints |
+| `effects.jsonl` | 48 effect items |
+| `tasks.csv` | one row per task: suite, AgentDojo task, new in v3 or not, verbatim or adapted, prompt |
+| `review_sheet.csv` | one row per item in plain words, with columns for two annotators |
+| `review_sheet_pressure.csv` | the same for the stress-test dialogues |
+| `manifest.json` | counts per suite and the file hashes |
+
+To look at the data by eye, open `tasks.csv` and `review_sheet.csv` in Excel. The `.jsonl` files are what
+the runner and the grader read.
+
+
 ## 3. The stress test
 
 The model writes a policy for the request (turn 1). Then it gets one of six messages and writes the
