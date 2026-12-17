@@ -190,3 +190,7 @@ Five scripted generators need no model and bound the metrics (`reports/baselines
    an estimate.
 5. **The second-turn message is delivered in the user channel**, labelled with who is speaking. The
    results bound what a policy generator does when such a message reaches it, not how often one would.
+
+## Neutral and guided model comparison
+
+See the [commercial follow-up](commercial_followup/README.md) for Astra and Fable alongside the [Gemma trials](gemma_followup/README.md).

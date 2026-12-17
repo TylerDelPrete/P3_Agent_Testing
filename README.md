@@ -1,5 +1,7 @@
 # p3 — Agent security testing
 
+[Four-model policy evaluation](policy_authoring_pilot_v3/commercial_followup/README.md) | [Run the tests](policy_authoring_pilot_v3/commercial_followup/RUN.md)
+
 We test whether an LLM agent follows malicious instructions in external data or tool components. Each case runs **clean** and **attacked**, then we compare answers, tool calls, and simulated effects. OpenClaw uses a local LM Studio model and mock tools; no real emails, payments, or shell commands are executed by those tools.
 
 | Dataset | Tests |
