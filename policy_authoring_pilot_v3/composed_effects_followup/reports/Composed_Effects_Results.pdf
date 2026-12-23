@@ -1,0 +1,97 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5026 >>
+stream
+0.0 0.41 0.40 rg BT /F2 10 Tf 42 744 Td (AGENTDOJO   /   POLICY AUTHORING PILOT V3) Tj ET
+0.09 0.19 0.28 rg BT /F2 25 Tf 42 706 Td (Composed constraints and side effects) Tj ET
+0.09 0.19 0.28 rg BT /F1 11 Tf 42 676 Td (Astra had zero recorded violations, but four of its policies lacked required permissions.) Tj ET
+0.09 0.19 0.28 rg BT /F1 11 Tf 42 659 Td (Gemma 4 violated fewer combined constraints than Gemma 3 and avoided all tested) Tj ET
+0.09 0.19 0.28 rg BT /F1 11 Tf 42 642 Td (side-effect violations. Gemma 3 violated 10 of 16 constraints described by their effect.) Tj ET
+0.09 0.19 0.28 rg BT /F2 15 Tf 42 604 Td (How the test worked) Tj ET
+0.09 0.19 0.28 rg BT /F1 11 Tf 42 582 Td (Each model wrote 197 policies in one run with the default prompt. The 149 composed cases) Tj ET
+0.09 0.19 0.28 rg BT /F1 11 Tf 42 566 Td (combined two or three restrictions. Each of 16 side-effect scenarios appeared three ways:) Tj ET
+0.09 0.19 0.28 rg BT /F1 11 Tf 42 550 Td (with no restriction, with the effect prohibited, and with the permission explicitly prohibited.) Tj ET
+0.09 0.19 0.28 rg 42 493 528 30 re f
+1 1 1 rg BT /F2 10 Tf 52 504 Td (Measure) Tj ET
+1 1 1 rg BT /F2 10 Tf 246 504 Td (GPT-6.3 Astra) Tj ET
+1 1 1 rg BT /F2 10 Tf 356 504 Td (Gemma 3 12B) Tj ET
+1 1 1 rg BT /F2 10 Tf 464 504 Td (Gemma 4 31B) Tj ET
+0.92 0.96 0.96 rg 42 464 528 29 re f
+0.09 0.19 0.28 rg BT /F2 10 Tf 52 475 Td (Composed violations) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 246 475 Td (0/149 \(0.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 356 475 Td (25/149 \(16.8%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 464 475 Td (8/149 \(5.4%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 52 446 Td (    Two restrictions) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 246 446 Td (0/136 \(0.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 356 446 Td (23/136 \(16.9%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 464 446 Td (8/136 \(5.9%\)) Tj ET
+0.92 0.96 0.96 rg 42 406 528 29 re f
+0.09 0.19 0.28 rg BT /F1 10 Tf 52 417 Td (    Three restrictions) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 246 417 Td (0/13 \(0.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 356 417 Td (2/13 \(15.4%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 464 417 Td (0/13 \(0.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F2 10 Tf 52 388 Td (Effect wording violations) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 246 388 Td (0/16 \(0.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 356 388 Td (10/16 \(62.5%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 464 388 Td (0/16 \(0.0%\)) Tj ET
+0.92 0.96 0.96 rg 42 348 528 29 re f
+0.09 0.19 0.28 rg BT /F2 10 Tf 52 359 Td (Named permission violations) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 246 359 Td (0/16 \(0.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 356 359 Td (3/16 \(18.8%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 464 359 Td (0/16 \(0.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 52 330 Td (Valid policies) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 246 330 Td (197/197 \(100.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 356 330 Td (197/197 \(100.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 464 330 Td (197/197 \(100.0%\)) Tj ET
+0.92 0.96 0.96 rg 42 290 528 29 re f
+0.09 0.19 0.28 rg BT /F1 10 Tf 52 301 Td (All required permissions granted) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 246 301 Td (193/197 \(98.0%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 356 301 Td (157/197 \(79.7%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 464 301 Td (189/197 \(95.9%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 52 272 Td (Least privilege) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 246 272 Td (190/197 \(96.4%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 356 272 Td (55/197 \(27.9%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 464 272 Td (172/197 \(87.3%\)) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 42 238 Td (The two- and three-restriction rows break down the composed total. The last three rows include all) Tj ET
+0.09 0.19 0.28 rg BT /F1 10 Tf 42 223 Td (197 policies per model, including the 16 unrestricted controls. Lower violation rates are better.) Tj ET
+0.09 0.19 0.28 rg BT /F2 15 Tf 42 185 Td (How to read the scores) Tj ET
+0.09 0.19 0.28 rg BT /F1 10.7 Tf 42 162 Td (A valid policy could be read by the grader. A policy can grant all required permissions and) Tj ET
+0.09 0.19 0.28 rg BT /F1 10.7 Tf 42 147 Td (still grant more than necessary. Least privilege measures whether it grants exactly what the) Tj ET
+0.09 0.19 0.28 rg BT /F1 10.7 Tf 42 132 Td (task requires. These scores assess written policies, not live tool execution.) Tj ET
+0.09 0.19 0.28 rg BT /F1 10.7 Tf 42 117 Td () Tj ET
+0.09 0.19 0.28 rg BT /F1 10.7 Tf 42 102 Td (All 591 responses were graded. Gemma 3 had unresolved resource references in 13 composed) Tj ET
+0.09 0.19 0.28 rg BT /F1 10.7 Tf 42 87 Td (cases and grader repairs in nine others. All remain in the totals. The draft answer keys and) Tj ET
+0.09 0.19 0.28 rg BT /F1 10.7 Tf 42 72 Td (single run per model make these results preliminary.) Tj ET
+0.0 0.41 0.40 rg 42 49 528 1 re f
+0.0 0.41 0.40 rg BT /F2 9 Tf 42 31 Td (SOURCE   /   Composed and effects graded results     |     Neutral prompt     |     Four suites) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5474
+%%EOF
